@@ -1131,6 +1131,200 @@ const ResourcesPage = () => {
         </div>
       </section>
 
+      {/* Relational Resources Section */}
+      <section id="relational" style={styles.resourceSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.resourceSectionTitle}>Relational Resources</h2>
+          <p style={styles.resourceSectionSubtitle}>Gospel-centered guidance for every season of relationships.</p>
+
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', maxWidth: '600px', margin: '0 auto' }}>
+            <Link to="/resources/rooted-and-rekindled" style={{ textDecoration: 'none' }}>
+              <div style={{
+                background: '#FFFDF9',
+                borderRadius: '16px',
+                padding: '32px',
+                boxShadow: '0 4px 20px rgba(45, 80, 72, 0.08)',
+                border: '1px solid #A8C6B6',
+                cursor: 'pointer',
+                transition: 'transform 0.2s ease, box-shadow 0.2s ease'
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.transform = 'translateY(-4px)';
+                e.currentTarget.style.boxShadow = '0 8px 30px rgba(45, 80, 72, 0.15)';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.transform = 'translateY(0)';
+                e.currentTarget.style.boxShadow = '0 4px 20px rgba(45, 80, 72, 0.08)';
+              }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
+                  <div style={{
+                    width: '60px',
+                    height: '60px',
+                    borderRadius: '12px',
+                    background: 'linear-gradient(135deg, #5B8A72 0%, #2D5048 100%)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    flexShrink: 0
+                  }}>
+                    <span style={{ fontSize: '28px' }}>💍</span>
+                  </div>
+                  <div>
+                    <h3 style={{
+                      color: '#2D5048',
+                      fontSize: '1.3rem',
+                      marginBottom: '8px',
+                      fontWeight: '600'
+                    }}>Rooted & Rekindled</h3>
+                    <p style={{
+                      color: '#4A5B52',
+                      fontSize: '0.95rem',
+                      lineHeight: '1.6',
+                      margin: 0
+                    }}>
+                      A gospel-centered marriage guide with covenant love, secure connection,
+                      and practical rhythms for couples.
+                    </p>
+                  </div>
+                  <div style={{
+                    color: '#5B8A72',
+                    fontSize: '24px',
+                    marginLeft: 'auto'
+                  }}>→</div>
+                </div>
+              </div>
+            </Link>
+
+            <Link to="/resources/rooted-and-connected" style={{ textDecoration: 'none' }}>
+              <div style={{
+                background: '#FFFDF9',
+                borderRadius: '16px',
+                padding: '32px',
+                boxShadow: '0 4px 20px rgba(45, 80, 72, 0.08)',
+                border: '1px solid #A8C6B6',
+                cursor: 'pointer',
+                transition: 'transform 0.2s ease, box-shadow 0.2s ease'
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.transform = 'translateY(-4px)';
+                e.currentTarget.style.boxShadow = '0 8px 30px rgba(45, 80, 72, 0.15)';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.transform = 'translateY(0)';
+                e.currentTarget.style.boxShadow = '0 4px 20px rgba(45, 80, 72, 0.08)';
+              }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
+                  <div style={{
+                    width: '60px',
+                    height: '60px',
+                    borderRadius: '12px',
+                    background: 'linear-gradient(135deg, #5B8A72 0%, #2D5048 100%)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    flexShrink: 0
+                  }}>
+                    <span style={{ fontSize: '28px' }}>🤝</span>
+                  </div>
+                  <div>
+                    <h3 style={{
+                      color: '#2D5048',
+                      fontSize: '1.3rem',
+                      marginBottom: '8px',
+                      fontWeight: '600'
+                    }}>Rooted & Connected</h3>
+                    <p style={{
+                      color: '#4A5B52',
+                      fontSize: '0.95rem',
+                      lineHeight: '1.6',
+                      margin: 0
+                    }}>
+                      A relational guide for singles, dating, divorced, or widowed - building
+                      covenant friendships in every season.
+                    </p>
+                  </div>
+                  <div style={{
+                    color: '#5B8A72',
+                    fontSize: '24px',
+                    marginLeft: 'auto'
+                  }}>→</div>
+                </div>
+              </div>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Seasonal Resources Section */}
+      <section id="seasonal" style={{ ...styles.resourceSection, background: 'linear-gradient(180deg, #F7F5F0 0%, #FFFDF9 100%)' }}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.resourceSectionTitle}>Seasonal Resources</h2>
+          <p style={styles.resourceSectionSubtitle}>Guidance for navigating holidays and special seasons with grace.</p>
+
+          <Link to="/resources/thriving-the-holidays" style={{ textDecoration: 'none' }}>
+            <div style={{
+              background: '#FFFDF9',
+              borderRadius: '16px',
+              padding: '32px',
+              boxShadow: '0 4px 20px rgba(45, 80, 72, 0.08)',
+              border: '1px solid #A8C6B6',
+              maxWidth: '600px',
+              margin: '0 auto',
+              cursor: 'pointer',
+              transition: 'transform 0.2s ease, box-shadow 0.2s ease'
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.transform = 'translateY(-4px)';
+              e.currentTarget.style.boxShadow = '0 8px 30px rgba(45, 80, 72, 0.15)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.transform = 'translateY(0)';
+              e.currentTarget.style.boxShadow = '0 4px 20px rgba(45, 80, 72, 0.08)';
+            }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
+                <div style={{
+                  width: '60px',
+                  height: '60px',
+                  borderRadius: '12px',
+                  background: 'linear-gradient(135deg, #5B8A72 0%, #2D5048 100%)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  flexShrink: 0
+                }}>
+                  <span style={{ fontSize: '28px' }}>🎄</span>
+                </div>
+                <div>
+                  <h3 style={{
+                    color: '#2D5048',
+                    fontSize: '1.3rem',
+                    marginBottom: '8px',
+                    fontWeight: '600'
+                  }}>Thriving the Holidays</h3>
+                  <p style={{
+                    color: '#4A5B52',
+                    fontSize: '0.95rem',
+                    lineHeight: '1.6',
+                    margin: 0
+                  }}>
+                    Seasonal rhythms, heart reflection, and grace for every age at home
+                    during the holiday season.
+                  </p>
+                </div>
+                <div style={{
+                  color: '#5B8A72',
+                  fontSize: '24px',
+                  marginLeft: 'auto'
+                }}>→</div>
+              </div>
+            </div>
+          </Link>
+        </div>
+      </section>
+
       {/* Privacy Policy Section */}
       <section id="privacy" style={styles.resourceSection}>
         <div style={styles.sectionContainer}>
@@ -1456,13 +1650,653 @@ const PrivacyPolicyPage = () => {
   );
 };
 
+// ROOTED & REKINDLED PAGE (Marriage Guide)
+const RootedAndRekindledPage = () => {
+  const navigate = useNavigate();
+
+  const sections = [
+    {
+      number: 1,
+      title: "The Order of the Home",
+      description: "Establishing God's design for the marriage relationship and household."
+    },
+    {
+      number: 2,
+      title: "The Heart of Covenant",
+      description: "Understanding marriage as a sacred covenant, not merely a contract."
+    },
+    {
+      number: 3,
+      title: "The Secure Bond",
+      description: "Building emotional safety and secure attachment in your relationship."
+    },
+    {
+      number: 4,
+      title: "Investing at the Heart Level",
+      description: "Practical ways to nurture intimacy and connection daily."
+    },
+    {
+      number: 5,
+      title: "The 14 Days to Valentine's",
+      description: "A two-week journey of intentional investments in your marriage."
+    }
+  ];
+
+  const frameworks = [
+    {
+      icon: "💍",
+      title: "Covenant Love",
+      source: "Tim Keller",
+      description: "Understanding marriage as a reflection of God's unconditional commitment to His people."
+    },
+    {
+      icon: "✝️",
+      title: "Sacred Purpose",
+      source: "Gary Thomas",
+      description: "Seeing marriage as a tool for sanctification and spiritual growth."
+    },
+    {
+      icon: "🤝",
+      title: "Secure Connection",
+      source: "Dr. Sue Johnson",
+      description: "Building emotional safety and responsive attachment bonds."
+    },
+    {
+      icon: "📅",
+      title: "Everyday Investment",
+      source: "FamilyLife",
+      description: "Practical rhythms and habits that strengthen your marriage daily."
+    }
+  ];
+
+  return (
+    <div style={{ paddingTop: '80px' }}>
+      {/* Hero Section */}
+      <section style={{
+        ...styles.guideHeroSection,
+        background: 'linear-gradient(135deg, #2D5048 0%, #5B8A72 100%)'
+      }}>
+        <div style={styles.sectionContainer}>
+          <span style={{ ...styles.sectionLabel, color: 'rgba(255,255,255,0.85)' }}>Marriage Formation Guide</span>
+          <h1 style={{ ...styles.guideTitle, color: '#FFFDF9' }}>Rooted & Rekindled</h1>
+          <p style={{ ...styles.guideSubtitle, color: 'rgba(255,255,255,0.9)' }}>Covenant love, secure connection, and practical rhythms for married couples</p>
+
+          <div style={styles.guideQuote}>
+            <p style={styles.quoteText}>"A cord of three strands is not quickly broken."</p>
+            <p style={styles.quoteRef}>Ecclesiastes 4:12</p>
+          </div>
+
+          <a
+            href="/rooted-and-rekindled.pdf"
+            download
+            style={styles.downloadButton}
+          >
+            Download Complete Guide (PDF)
+          </a>
+        </div>
+      </section>
+
+      {/* Four Streams Framework Section */}
+      <section style={styles.phasesSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.phasesSectionTitle}>The Marriage Formation Framework</h2>
+          <p style={styles.phasesIntro}>This guide weaves together four streams of wisdom to help you build a thriving, God-honoring marriage.</p>
+
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(4, 1fr)',
+            gap: '24px',
+            marginTop: '40px'
+          }} className="contents-grid">
+            {frameworks.map((framework, index) => (
+              <div key={index} style={{
+                background: '#FFFDF9',
+                borderRadius: '16px',
+                padding: '28px 24px',
+                boxShadow: '0 4px 20px rgba(45, 80, 72, 0.08)',
+                border: '1px solid rgba(168, 198, 182, 0.3)',
+                textAlign: 'center'
+              }}>
+                <div style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  background: 'linear-gradient(135deg, #5B8A72 0%, #2D5048 100%)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  margin: '0 auto 16px',
+                  fontSize: '24px'
+                }}>
+                  {framework.icon}
+                </div>
+                <h4 style={{
+                  color: '#2D5048',
+                  fontSize: '1.1rem',
+                  fontWeight: '600',
+                  marginBottom: '4px'
+                }}>{framework.title}</h4>
+                <p style={{
+                  color: '#5B8A72',
+                  fontSize: '0.85rem',
+                  fontStyle: 'italic',
+                  marginBottom: '12px'
+                }}>{framework.source}</p>
+                <p style={{
+                  color: '#4A5B52',
+                  fontSize: '0.9rem',
+                  lineHeight: '1.6',
+                  margin: 0
+                }}>{framework.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Five Sections Overview */}
+      <section style={styles.guideContentsSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.contentsSectionTitle}>What's Inside the Guide</h2>
+
+          <div style={styles.phasesGrid}>
+            {sections.map((section) => (
+              <div key={section.number} style={styles.phaseCard}>
+                <div style={styles.phaseNumber}>{section.number}</div>
+                <div style={styles.phaseContent}>
+                  <h3 style={styles.phaseTitle}>{section.title}</h3>
+                  <p style={styles.phaseDescription}>{section.description}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div style={{ textAlign: 'center', marginTop: '40px' }}>
+            <a
+              href="/rooted-and-rekindled.pdf"
+              download
+              style={styles.downloadButton}
+            >
+              Download the Full Guide
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Partnership Note */}
+      <section style={styles.partnershipNoteSection}>
+        <div style={styles.sectionContainer}>
+          <div style={styles.partnershipNote}>
+            <h4 style={styles.partnershipNoteTitle}>Strengthen Your Marriage</h4>
+            <p style={styles.partnershipNoteText}>
+              Whether you're newlyweds or celebrating decades together, every marriage benefits from
+              intentional investment. This guide provides a framework for deeper connection and renewed
+              commitment, rooted in faith and supported by research.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section style={styles.ctaSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.ctaTitle}>Looking for Marriage Support?</h2>
+          <p style={styles.ctaText}>Our counselors specialize in helping couples build stronger, healthier relationships.</p>
+          <button onClick={() => navigate('/contact')} style={styles.ctaButton}>
+            Contact Us
+          </button>
+          <p style={{ marginTop: '20px', color: 'rgba(255,255,255,0.8)', fontSize: '15px' }}>
+            {config.phone} • {config.email}
+          </p>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+// ROOTED & CONNECTED PAGE (Relational Guide)
+const RootedAndConnectedPage = () => {
+  const navigate = useNavigate();
+
+  const sections = [
+    {
+      number: 1,
+      title: "The Order of a Rooted Life",
+      subtitle: "The Foundation",
+      description: "Christ first, the family of God second, and intentional rhythms built on both."
+    },
+    {
+      number: 2,
+      title: "The Heart of Covenant Friendship",
+      subtitle: "The Purpose",
+      description: "Gospel-shaped love and loyalty in all your relationships."
+    },
+    {
+      number: 3,
+      title: "The Secure Bond in Community",
+      subtitle: "The Connection",
+      description: "Safe, honest connection with others through accessibility, responsiveness, and engagement."
+    },
+    {
+      number: 4,
+      title: "Investing at the Heart Level",
+      subtitle: "The Practice",
+      description: "Rhythms that keep love and community growing daily, weekly, monthly, and yearly."
+    },
+    {
+      number: 5,
+      title: "The 14 Days to Valentine's",
+      subtitle: "The Plan",
+      description: "February 1-14, 2027: One small, intentional step each day to practice gospel love."
+    }
+  ];
+
+  const frameworks = [
+    {
+      icon: "💛",
+      title: "Covenant Love",
+      source: "Timothy Keller & C.S. Lewis",
+      description: "Gospel friendship as a covenant commitment, not consumer convenience."
+    },
+    {
+      icon: "✝️",
+      title: "Sacred Purpose",
+      source: "1 Corinthians 7 & Spiritual Formation",
+      description: "Every season of life is an arena where God shapes our character."
+    },
+    {
+      icon: "🤝",
+      title: "Secure Connection",
+      source: "Dr. Sue Johnson",
+      description: "Being accessible, responsive, and engaged with the people God has placed around us."
+    },
+    {
+      icon: "🏠",
+      title: "Everyday Investment",
+      source: "Biblical Community & Hospitality",
+      description: "Deep belonging built through ordinary, repeated choices of presence and prayer."
+    }
+  ];
+
+  return (
+    <div style={{ paddingTop: '80px' }}>
+      {/* Hero Section */}
+      <section style={{
+        ...styles.guideHeroSection,
+        background: 'linear-gradient(135deg, #2D5048 0%, #5B8A72 100%)'
+      }}>
+        <div style={styles.sectionContainer}>
+          <span style={{ ...styles.sectionLabel, color: 'rgba(255,255,255,0.85)' }}>Relational Formation Guide</span>
+          <h1 style={{ ...styles.guideTitle, color: '#FFFDF9' }}>Rooted & Connected</h1>
+          <p style={{ ...styles.guideSubtitle, color: 'rgba(255,255,255,0.9)' }}>Covenant friendship, secure connection, and practical rhythms for every season of life</p>
+
+          <div style={styles.guideQuote}>
+            <p style={styles.quoteText}>"A friend loves at all times, and a brother is born for a time of adversity."</p>
+            <p style={styles.quoteRef}>Proverbs 17:17</p>
+          </div>
+
+          <a
+            href="/rooted-and-connected.pdf"
+            download
+            style={styles.downloadButton}
+          >
+            Download Complete Guide (PDF)
+          </a>
+        </div>
+      </section>
+
+      {/* Four Streams Framework Section */}
+      <section style={styles.phasesSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.phasesSectionTitle}>The Relational Formation Framework</h2>
+          <p style={styles.phasesIntro}>Whether you are single, dating, divorced, or widowed, this guide draws on four streams of wisdom to help you build deeply rooted, gospel-centered relationships.</p>
+
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(4, 1fr)',
+            gap: '24px',
+            marginTop: '40px'
+          }} className="contents-grid">
+            {frameworks.map((framework, index) => (
+              <div key={index} style={{
+                background: '#FFFDF9',
+                borderRadius: '16px',
+                padding: '28px 24px',
+                boxShadow: '0 4px 20px rgba(45, 80, 72, 0.08)',
+                border: '1px solid rgba(168, 198, 182, 0.3)',
+                textAlign: 'center'
+              }}>
+                <div style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  background: 'linear-gradient(135deg, #5B8A72 0%, #2D5048 100%)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  margin: '0 auto 16px',
+                  fontSize: '24px'
+                }}>
+                  {framework.icon}
+                </div>
+                <h4 style={{
+                  color: '#2D5048',
+                  fontSize: '1.1rem',
+                  fontWeight: '600',
+                  marginBottom: '4px'
+                }}>{framework.title}</h4>
+                <p style={{
+                  color: '#5B8A72',
+                  fontSize: '0.85rem',
+                  fontStyle: 'italic',
+                  marginBottom: '12px'
+                }}>{framework.source}</p>
+                <p style={{
+                  color: '#4A5B52',
+                  fontSize: '0.9rem',
+                  lineHeight: '1.6',
+                  margin: 0
+                }}>{framework.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Five Sections Overview */}
+      <section style={styles.guideContentsSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.contentsSectionTitle}>What's Inside the Guide</h2>
+
+          <div style={styles.phasesGrid}>
+            {sections.map((section) => (
+              <div key={section.number} style={styles.phaseCard}>
+                <div style={styles.phaseNumber}>{section.number}</div>
+                <div style={styles.phaseContent}>
+                  <h3 style={styles.phaseTitle}>{section.title}</h3>
+                  <p style={styles.phaseAges}>{section.subtitle}</p>
+                  <p style={styles.phaseDescription}>{section.description}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div style={{ textAlign: 'center', marginTop: '40px' }}>
+            <a
+              href="/rooted-and-connected.pdf"
+              download
+              style={styles.downloadButton}
+            >
+              Download the Full Guide
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Partnership Note */}
+      <section style={styles.partnershipNoteSection}>
+        <div style={styles.sectionContainer}>
+          <div style={styles.partnershipNote}>
+            <h4 style={styles.partnershipNoteTitle}>For Every Season of Life</h4>
+            <p style={styles.partnershipNoteText}>
+              Human beings were never meant to walk alone. Whether you're single, dating, divorced, or widowed,
+              this guide offers practical wisdom for building covenant friendships and community that reflect
+              the love of Christ. Use it on your own, with a close friend, or in your small group.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section style={styles.ctaSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.ctaTitle}>Need Support on Your Journey?</h2>
+          <p style={styles.ctaText}>Our counselors are here to help you navigate relationships in every season of life.</p>
+          <button onClick={() => navigate('/contact')} style={styles.ctaButton}>
+            Contact Us
+          </button>
+          <p style={{ marginTop: '20px', color: 'rgba(255,255,255,0.8)', fontSize: '15px' }}>
+            {config.phone} • {config.email}
+          </p>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+// THRIVING THE HOLIDAYS PAGE
+const ThrivingTheHolidaysPage = () => {
+  const navigate = useNavigate();
+
+  const phases = [
+    {
+      number: 1,
+      title: "Early Childhood",
+      ages: "Ages 3-4½",
+      stage: "Preschool / Pre-K",
+      role: "The Commander",
+      description: "Providing a safe perimeter of routines and calm amidst holiday chaos."
+    },
+    {
+      number: 2,
+      title: "Middle Childhood",
+      ages: "Ages 5-7",
+      stage: "Kindergarten - 2nd Grade",
+      role: "The Coach",
+      description: "Guiding excitement and expectations while maintaining healthy limits."
+    },
+    {
+      number: 3,
+      title: "Pre-Adolescence",
+      ages: "Ages 8-10",
+      stage: "3rd - 5th Grade",
+      role: "The Captain",
+      description: "Navigating social dynamics and family gatherings with growing awareness."
+    },
+    {
+      number: 4,
+      title: "Early Adolescence",
+      ages: "Ages 11-12",
+      stage: "6th - 7th Grade",
+      role: "The Counselor",
+      description: "Listening to anxieties and helping process complex family emotions."
+    },
+    {
+      number: 5,
+      title: "High School & Adulthood",
+      ages: "Ages 13-18+",
+      stage: "9th Grade & Beyond",
+      role: "The Consultant",
+      description: "Respecting their independence while staying available for support."
+    }
+  ];
+
+  const frameworks = [
+    {
+      icon: "🪞",
+      title: "Heart Mirror",
+      source: "Dan Allender",
+      description: "Recognizing what your child's behavior exposes in your own heart."
+    },
+    {
+      icon: "🧠",
+      title: "Phase Wisdom",
+      source: "Daystar Counseling",
+      description: "Honoring your child's emotional and neurological limits this season."
+    },
+    {
+      icon: "🕯️",
+      title: "Household Liturgies",
+      source: "Justin Whitmel Earley",
+      description: "Protecting rhythms of prayer, mealtime, and rest that form hearts in the gospel."
+    },
+    {
+      icon: "⚙️",
+      title: "Habit Mechanics",
+      source: "James Clear",
+      description: "Using micro-steps and environmental design to lower friction for peace."
+    }
+  ];
+
+  return (
+    <div style={{ paddingTop: '80px' }}>
+      {/* Hero Section */}
+      <section style={{
+        ...styles.guideHeroSection,
+        background: 'linear-gradient(135deg, #2D5048 0%, #5B8A72 100%)'
+      }}>
+        <div style={styles.sectionContainer}>
+          <span style={{ ...styles.sectionLabel, color: 'rgba(255,255,255,0.85)' }}>A Gospel-Centered Guide</span>
+          <h1 style={{ ...styles.guideTitle, color: '#FFFDF9' }}>Thriving the Holidays</h1>
+          <p style={{ ...styles.guideSubtitle, color: 'rgba(255,255,255,0.9)' }}>Seasonal rhythms, heart reflection, and grace for every age at home</p>
+
+          <div style={styles.guideQuote}>
+            <p style={styles.quoteText}>"Peace I leave with you; my peace I give you. I do not give to you as the world gives. Do not let your hearts be troubled and do not be afraid."</p>
+            <p style={styles.quoteRef}>John 14:27</p>
+          </div>
+
+          <a
+            href="/thriving-the-holidays.pdf"
+            download
+            style={styles.downloadButton}
+          >
+            Download Complete Guide (PDF)
+          </a>
+        </div>
+      </section>
+
+      {/* Four Frameworks Section */}
+      <section style={styles.phasesSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.phasesSectionTitle}>The Holiday Formation Framework</h2>
+          <p style={styles.phasesIntro}>When holiday expectations hit, our household scaffolding crumbles. These four frameworks help you navigate the season with peace.</p>
+
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(4, 1fr)',
+            gap: '24px',
+            marginTop: '40px'
+          }} className="contents-grid">
+            {frameworks.map((framework, index) => (
+              <div key={index} style={{
+                background: '#FFFDF9',
+                borderRadius: '16px',
+                padding: '28px 24px',
+                boxShadow: '0 4px 20px rgba(45, 80, 72, 0.08)',
+                border: '1px solid rgba(168, 198, 182, 0.3)',
+                textAlign: 'center'
+              }}>
+                <div style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  background: 'linear-gradient(135deg, #5B8A72 0%, #2D5048 100%)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  margin: '0 auto 16px',
+                  fontSize: '24px'
+                }}>
+                  {framework.icon}
+                </div>
+                <h4 style={{
+                  color: '#2D5048',
+                  fontSize: '1.1rem',
+                  fontWeight: '600',
+                  marginBottom: '4px'
+                }}>{framework.title}</h4>
+                <p style={{
+                  color: '#5B8A72',
+                  fontSize: '0.85rem',
+                  fontStyle: 'italic',
+                  marginBottom: '12px'
+                }}>{framework.source}</p>
+                <p style={{
+                  color: '#4A5B52',
+                  fontSize: '0.9rem',
+                  lineHeight: '1.6',
+                  margin: 0
+                }}>{framework.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Five Phases Section */}
+      <section style={styles.guideContentsSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.contentsSectionTitle}>Phase-by-Phase Guidance</h2>
+          <p style={styles.phasesIntro}>Each phase of your child's development calls for a different parenting posture during the holidays.</p>
+
+          <div style={styles.phasesGrid}>
+            {phases.map((phase) => (
+              <div key={phase.number} style={styles.phaseCard}>
+                <div style={styles.phaseNumber}>{phase.number}</div>
+                <div style={styles.phaseContent}>
+                  <h3 style={styles.phaseTitle}>{phase.title}</h3>
+                  <p style={styles.phaseAges}>{phase.ages}</p>
+                  <p style={styles.phaseStage}>{phase.stage}</p>
+                  <div style={styles.phaseRoleBox}>
+                    <span style={styles.phaseRoleLabel}>Your Posture:</span>
+                    <span style={styles.phaseRole}>{phase.role}</span>
+                  </div>
+                  <p style={styles.phaseDescription}>{phase.description}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div style={{ textAlign: 'center', marginTop: '40px' }}>
+            <a
+              href="/thriving-the-holidays.pdf"
+              download
+              style={styles.downloadButton}
+            >
+              Download the Full Guide
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Partnership Note */}
+      <section style={styles.partnershipNoteSection}>
+        <div style={styles.sectionContainer}>
+          <div style={styles.partnershipNote}>
+            <h4 style={styles.partnershipNoteTitle}>Peace This Season</h4>
+            <p style={styles.partnershipNoteText}>
+              The holidays can be overwhelming, but they don't have to be. This guide helps you shift from
+              performance to presence, anchoring your family in the real purpose of the season: honoring
+              Christ, connecting intentionally, and communicating His love.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section style={styles.ctaSection}>
+        <div style={styles.sectionContainer}>
+          <h2 style={styles.ctaTitle}>Need Support This Season?</h2>
+          <p style={styles.ctaText}>Our counselors are here to help your family navigate the holidays with grace.</p>
+          <button onClick={() => navigate('/contact')} style={styles.ctaButton}>
+            Contact Us
+          </button>
+          <p style={{ marginTop: '20px', color: 'rgba(255,255,255,0.8)', fontSize: '15px' }}>
+            {config.phone} • {config.email}
+          </p>
+        </div>
+      </section>
+    </div>
+  );
+};
+
 // MAIN APP COMPONENT
 const App = () => {
   return (
     <div style={styles.container}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap');
-        
+
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
         body { overflow-x: hidden; }
@@ -1643,6 +2477,9 @@ const App = () => {
           <Route path="/contact-us" element={<ContactPage />} />
           <Route path="/resources" element={<ResourcesPage />} />
           <Route path="/resources/growing-up-in-grace" element={<GrowingUpInGracePage />} />
+          <Route path="/resources/rooted-and-rekindled" element={<RootedAndRekindledPage />} />
+          <Route path="/resources/rooted-and-connected" element={<RootedAndConnectedPage />} />
+          <Route path="/resources/thriving-the-holidays" element={<ThrivingTheHolidaysPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
         </Routes>
       </main>
