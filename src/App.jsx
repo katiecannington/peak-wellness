@@ -513,9 +513,30 @@ const TeamPage = () => {
 
       <section style={{ padding: '60px 32px', background: '#FFFDF9' }}>
         <div style={styles.sectionContainer}>
-          <div className="team-grid-3" style={styles.teamGridPage}>
-            {config.team.map((member, index) => (
+          {/* First row - 3 members */}
+          <div className="team-grid-3" style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(3, 1fr)',
+            gap: '24px',
+            maxWidth: '900px',
+            margin: '0 auto 24px auto'
+          }}>
+            {config.team.slice(0, 3).map((member, index) => (
               <TeamMemberCard key={index} member={member} />
+            ))}
+          </div>
+          {/* Second row - 2 members centered */}
+          <div style={{
+            display: 'flex',
+            justifyContent: 'center',
+            gap: '24px',
+            maxWidth: '900px',
+            margin: '0 auto'
+          }} className="team-row-2">
+            {config.team.slice(3, 5).map((member, index) => (
+              <div key={index} style={{ width: 'calc(33.333% - 16px)', minWidth: '250px' }}>
+                <TeamMemberCard member={member} />
+              </div>
             ))}
           </div>
         </div>
@@ -2364,6 +2385,8 @@ const App = () => {
           .services-grid { grid-template-columns: repeat(2, 1fr) !important; }
           .services-grid-5 .service-card-photo { width: calc(50% - 12px) !important; max-width: none !important; }
           .team-grid, .team-grid-3 { grid-template-columns: repeat(2, 1fr) !important; }
+          .team-row-2 { flex-wrap: wrap !important; }
+          .team-row-2 > div { width: calc(50% - 12px) !important; min-width: auto !important; }
           .testimonials-grid { grid-template-columns: 1fr !important; }
           .insurance-grid { grid-template-columns: repeat(2, 1fr) !important; }
           .rights-grid { grid-template-columns: 1fr !important; }
@@ -2378,6 +2401,8 @@ const App = () => {
           .services-grid-5 { flex-direction: column !important; align-items: center !important; }
           .services-grid-5 .service-card-photo { width: 100% !important; max-width: 100% !important; min-width: auto !important; }
           .team-grid, .team-grid-3 { grid-template-columns: 1fr !important; }
+          .team-row-2 { flex-direction: column !important; align-items: center !important; }
+          .team-row-2 > div { width: 100% !important; max-width: 350px !important; }
           .about-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
           .contact-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
           .location-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
